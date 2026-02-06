@@ -1,0 +1,13 @@
+# Secrets - NEVER commit
+dont_share.py
+key_file.py
+
+# Bot state
+bot_state.json
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.claude/
